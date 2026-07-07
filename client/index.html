@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Habit Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>Habit Tracker</h1>
+      <p class="subtitle">Build streaks. Don't break the chain.</p>
+    </header>
+
+    <!-- Form to add a new habit -->
+    <form id="habit-form">
+      <input type="text" id="habit-name" placeholder="Habit name (e.g. Drink water)" required maxlength="100" />
+      <input type="text" id="habit-description" placeholder="Description (optional)" />
+      <button type="submit">Add Habit</button>
+    </form>
+
+    <!-- Error banner, hidden unless something goes wrong -->
+    <div id="error-banner" class="error-banner hidden"></div>
+
+    <!-- Habits get rendered into this list by script.js -->
+    <div id="habit-list" class="habit-list">
+      <p class="empty-state" id="empty-state">Loading habits...</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "habit-tracker-api",
+  "version": "1.0.0",
+  "description": "A simple REST API for tracking daily habits and streaks, built with Node.js + Express, using a JSON file as the data store.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["express", "rest-api", "nodejs", "habit-tracker"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

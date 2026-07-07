@@ -1,0 +1,31 @@
+[
+  {
+    "id": "1",
+    "name": "Drink 2L of water",
+    "description": "Stay hydrated throughout the day",
+    "createdAt": "2026-07-01T08:00:00.000Z",
+    "checkIns": [
+      "2026-07-01",
+      "2026-07-02",
+      "2026-07-03"
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Read 20 pages",
+    "description": "Read a book before bed",
+    "createdAt": "2026-07-02T08:00:00.000Z",
+    "checkIns": [
+      "2026-07-02"
+    ]
+  },
+  {
+    "id": "44d3ba39-85f5-46ce-adc0-fcfea136cfbf",
+    "name": "Drink Water",
+    "description": "",
+    "createdAt": "2026-07-07T07:43:42.531Z",
+    "checkIns": [
+      "2026-07-07"
+    ]
+  }
+]
